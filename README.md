@@ -1,4 +1,4 @@
-https://skid.solutions/
+<p align="center">https://skid.solutions/</p>
 
 <p align="center">
   <img src="Assets/ss.png" alt="Skid Solutions Banner" width="350" />
